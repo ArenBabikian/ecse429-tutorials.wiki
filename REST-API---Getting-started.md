@@ -1,22 +1,14 @@
-
-In this tutorial, we'll learn a brief about the following concepts:
-
-1. API & API Types
-2. Postman: Introduction and Installation
-3. Exploring an API
-4. Exercise 
-5. Exploratory Testing: Introduction & Terminologies
-6. Exploratory Testing: Time-based session & Demo
+Here are a few getting started resources related to REST APIs.
 
 # 1. Application Programming Interface
 An API (Application Programming Interface) is a software-to-software interface that enables two systems, i.e. one be our local machine and the other to be a server, to exchange data among each other.
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/API.png" height="205">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/API.png" height="205">
 </kbd>
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/API2.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/API2.png" height="300">
 </kbd>
 <br>
 ### a. API verbs: Would let us to access and/or manipulate the server resources, if we are authenticated to do so.
@@ -39,14 +31,8 @@ Standard response code: 200 (OK) or 201 (Created)
 A successful response of DELETE requests SHOULD be HTTP response code 200 (OK) if the response includes an entity describing the status, 202 (Accepted) if the action has been queued, or 204 (No Content) if the action has been performed but the response does not include an entity.
 <br>
 <br>
-**IDEMPOTENCY**:
-<br>
-<br>
-**SAFETY**:
-<br>
-<br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/CRUD.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/CRUD.png" height="300">
 </kbd>
 <br>
 Sample URL: https://api.github.com/users/octocat 
@@ -63,7 +49,7 @@ Sample URL: https://api.github.com/users/octocat
 <br>
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Graph.jpeg" height="250">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/Graph.jpeg" height="250">
 </kbd>
 <br>
 <br>
@@ -84,7 +70,7 @@ _**"Postman is an application used for API testing. It is an HTTP client that te
 _Step 1_: Go to [https://www.postman.com/downloads/](https://www.postman.com/downloads/) 
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Postman.png" height="250">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/Postman.png" height="250">
 </kbd>
 <br>
 _Step 2_: Download the file best suitable based on the configuration of your computer and OS.
@@ -92,7 +78,7 @@ _Step 2_: Download the file best suitable based on the configuration of your com
 _Step 3_: Follow on-screen instructions and install it.
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Postman_home.png" height="400">
+  <img style="opacity: 0.5;;" src="https://github.com/ArenBabikian/ecse429-tutorials/blob/main/APIGettingStarted/Postman_home.png" height="400">
 </kbd>
 <br>
 Explore the various elements of the Postman.
