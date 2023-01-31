@@ -1,0 +1,100 @@
+
+In this tutorial, we'll learn a brief about the following concepts:
+
+1. API & API Types
+2. Postman: Introduction and Installation
+3. Exploring an API
+4. Exercise 
+5. Exploratory Testing: Introduction & Terminologies
+6. Exploratory Testing: Time-based session & Demo
+
+# 1. Application Programming Interface
+An API (Application Programming Interface) is a software-to-software interface that enables two systems, i.e. one be our local machine and the other to be a server, to exchange data among each other.
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/API.png" height="205">
+</kbd>
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/API2.png" height="300">
+</kbd>
+<br>
+### a. API verbs: Would let us to access and/or manipulate the server resources, if we are authenticated to do so.
+**GET**: Request to retrieve resource representation and information. As GET requests do not change the state of the resource, these are said to be safe methods. 
+<br>
+Standard response code: 200 (OK)
+<br>
+<br>
+**POST**: Request to create new subordinate resources, e.g., a file is subordinate to its parent directory or a row is subordinate to a database table.
+<br>
+Standard response code: 201 (Created)
+<br>
+<br>
+**PUT**: Requests primarily to update an existing resource (if the resource does not exist, then API may create a new resource).
+<br>
+Standard response code: 200 (OK) or 201 (Created)
+<br>
+<br>
+**DELETE**: As the name applies, DELETE requests are used to delete resources (identified by the Request-URI). 
+A successful response of DELETE requests SHOULD be HTTP response code 200 (OK) if the response includes an entity describing the status, 202 (Accepted) if the action has been queued, or 204 (No Content) if the action has been performed but the response does not include an entity.
+<br>
+<br>
+**IDEMPOTENCY**:
+<br>
+<br>
+**SAFETY**:
+<br>
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/CRUD.png" height="300">
+</kbd>
+<br>
+Sample URL: https://api.github.com/users/octocat 
+<br>
+<br>
+### b. API Types
+**REST**: (Representation State transfer) -  This is a very common way of creating APIs. When you make a REST API, you're following a set of standards laid out in the doctoral thesis of Roy Fielding. Probably most APIs created today are RESTful in nature, and if you aren't sure what kind of API you're working with, a good guess is that it's of type RESTful. A RESTful API is one that consistently send requests for HTTP protocols such as GET, POST, PUT and DELETE to access or manipulate resources of interest, accessible through their internet address or URL. 
+<br>
+<br>
+**SOAP**: This stands for Simple Object Access Protocol approach. The major difference between REST and a SOAP API, is that a SOAP API is more standardized. It needs to follow a stricter set of rules than a REST API. These rules are known as the Web Services Description Language, or WSDL, and they define what form a SOAP message should take, and also what the response should look like.
+<br>
+<br>
+**GraphQL**:  REST and GraphQL are two API design approaches that fulfil the same function: data transmission and manipulation via internet protocols such as HTTP. However, how they do so varies significantly. GraphQL is a query language, whereas REST is an architectural pattern. 
+<br>
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Graph.jpeg" height="250">
+</kbd>
+<br>
+<br>
+<br>
+**Hypermedia**: Hypermedia is a term that describes a way of using RESTful APIs, in a way that the API itself tells you what commands are available to use. In essence, when we send a request to the server, we get back the actions that are available for us or we are authenticated to follow those actions, for the object that you're looking at. This is exactly what happens when we go to a web page. We ask for a resource, we get back the page, and on that page, there are links that allow us to go to other places on the web.
+<br>
+<br>
+
+# 2. Postman
+
+If we want to test APIs, we're going to need to use a tool that will let us easily send and receive commands to the APIs that we're testing. 
+Postman is a very intuitive and easy to use tool when it comes to API testing. It's free to use and it has a large active user base, so there are many resources if you find yourself Googling for answers. 
+
+_**"Postman is an application used for API testing. It is an HTTP client that tests HTTP request protocols, utilizing a graphical user interface, through which we obtain different types of API responses that are needed to be subsequently validated."**_
+
+### Installation
+
+_Step 1_: Go to [https://www.postman.com/downloads/](https://www.postman.com/downloads/) 
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Postman.png" height="250">
+</kbd>
+<br>
+_Step 2_: Download the file best suitable based on the configuration of your computer and OS.
+<br>
+_Step 3_: Follow on-screen instructions and install it.
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2022/tutorials/blob/main/assets/3-APIAndExploratoryTesting/Postman_home.png" height="400">
+</kbd>
+<br>
+Explore the various elements of the Postman.
+<br>
+
